@@ -9,7 +9,14 @@
 <body>
     <div id="calculator">
         <label for="initialdeposit">What is your initial deposit?</label>
-        <input type="text" id="initialdeposit" placeholder="Initial Contribution:">
+        <input type="text" id="initialdeposit" >
+        <br>
+        <label for="yearsofgrowth">How many years of growth?</label>
+        <input type="text" id="yearsofgrowth" >
+        <br>
+        <label for="eror">What is the estimated rate of return?</label>
+        <input type="text" id="eror" >
+        <br>
         <form>
             <label for="compoundfrequency">Compound Frequency:</label>
             <select id="cfoptions" name="times">
@@ -18,6 +25,19 @@
                 <option value="annually">Annually</option>
             </select>
         </form>
+        <label for="contributionamount">What is the contribution amount?</label>
+        <input type="text" id="contributionamount" >
+        <br>
+        <form>
+            <label for="contributionfrequency">Contribution Frequency:</label>
+            <select id="contributionfrequency" name="frequency">
+                <option value="monthly">Montly</option>
+                <option value="annually">Annually</option>
+            </select>
+        </form>
+        <input type="button" id="calculatebutton" value="Calculate">
+        <br>
+        <br>
     </div>
         
     
